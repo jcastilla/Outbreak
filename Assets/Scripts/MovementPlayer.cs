@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 public class PlayerMovement : MonoBehaviour
 {
     public float speed = 5f;
-    public float force = 10f;
+    public float force = 12f;
     private Rigidbody rb;
 
     //Bonus Extra
